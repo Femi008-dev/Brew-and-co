@@ -1,0 +1,244 @@
+<! DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew & Co.</title>
+    <link rel="stylesheet" href="brew.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="brew.js" defer></script>
+</head>
+<body>
+<header>
+    <h1>Brew & Co.<span>☕️</span></h1>
+    
+    <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#Contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+<section class="hero">
+  
+      <div class="hero-content">
+        <span>FRESHLY BREWED DAILY</span>
+  <h2>Your daily cup <br> of happiness.</h2>
+        
+        <p>
+          Good coffee, beautiful moments.
+          Discover your new favourite blend.
+        </p>
+      <a href="#menu">Explore Our Menu</a>
+    </div>
+    
+       <div class="hero-image">
+             <img src="brew.jpeg" alt="a cup           of coffee">
+           <span>thedrinkjournal</span>
+       </div>
+</section>
+    
+    <section class="about">
+        
+        <div class="about-heading">
+            <h2>A little about us</h2>
+            <p>We believe every great day deserves a great cup of coffee.</p>
+        </div>
+      
+      <div class="about-cards">
+          
+          <div class="about-card">
+              <span>01</span>
+              <h3>Quality beans</h3>
+              <p>Carefully selected coffee.</p>
+          </div>
+          
+          <div class="about-card">
+              <span>02</span>
+              <h3>Made with Love</h3>
+              <p>Freshly made everyday.</p>
+          </div>
+          
+      </div>
+</section>
+
+<section class="menu" id="menu">
+  
+    <div class="menu-heading">
+   
+     <div class="menu-label">
+       <span></span>
+       <span>OUR MENU</span>
+       <span></span>
+     </div>
+     
+      <h2>Find your perfect cup</h2>
+      <p>Simple. Delicious. Always Satisfying.</p>
+      
+   </div>
+   
+   <div class="menu-cards">
+       
+       <div class="menu-card">
+           <img src="Iced-latte.JPEG" alt="iced-latte">
+           
+           <div class="menu-info">
+               <h3>Iced Latte</h3>
+               <p>Chilled espresso with snooth milk.</p>
+               <span>N 2,500</span>
+           </div>
+       </div>
+       
+       <div class="menu-card">
+           <img src="Cappuccino.JPEG" alt="cappucinno">
+           <div class="menu-info">
+               <h3>Cappuccino</h3>
+              <p>Rich creamy and smooth.</p>
+               <span>N 3000</span>
+           </div>
+       </div>
+       
+       <div class="menu-card">
+  <img src="Mocha.JPEG" alt="mocha jhoor ">
+           <div class="menu-info">
+               <h3>Mocha</h3>
+               <p>Chocolate meets coffee perfection</p>
+               <span>N 3500</span>
+           </div>
+       </div>
+       
+       <div class="menu-card">
+           <img src="Vanilla-latte.JPEG" alt="you no sabi vanilla keh">
+           <div class="menu-info">
+               <h3>Vanilla Latte</h3>
+               <p>Smooth coffee,sweet vanilla.</p>
+               <span>N 4000</span>
+           </div>
+       </div>
+       
+   </div>
+     
+</section>
+
+<section class="contact-banner">
+    <div class="contact-text">
+        <h2>Good coffee. Good mood.</h2>
+        
+        <p>Get in touch and enjoy more</p>
+    </div>
+    
+    <a href="#Contact">Contact Us</a>
+    
+</section>
+
+
+
+<section class="contact-section" id="Contact">
+   
+     <div class="contact-heading">
+    <p>GET IN TOUCH</p>
+    <h2>Let's Talk Coffee</h2>
+    <span>Have a question or just want to say hello? 
+    We'd love to hear from you.
+    </span>
+</div>
+
+<div class="contact-details">
+  
+    <div class="contact-card">
+       <span>📨</span>
+       <h3>Email</h3>
+       <a href="mailto:danielakinwunmi67@gmail.com">hello@brew.com</a>
+   </div>
+   
+   <div class="contact-card">
+       <span>📞</span>
+       <h3>Phone</h3>
+       <a href="tel:+2349046086725">09046086725</a>
+   </div>
+    
+</div>
+
+<div class="form-heading">
+    <h2>Send us a message</h2>
+    <p>We'd love to hear from you. Fill in the form below.</p>
+</div>
+
+<form class="contact-form">
+  
+   <div class="form-group">
+          
+    <label for="name">YOUR NAME:</label>
+    
+    <input 
+    type="text" 
+    id="name"
+    name="name" 
+    placeholder="Enter Your Name"
+    required
+    >
+  </div>
+    
+    <div class="form-group">
+       
+         <label for="email">EMAIL ADDRESS:</label>
+        
+        <input 
+        type="email" 
+        id="email"
+        name="email" 
+        placeholder="Enter your email"
+        required
+        >
+        
+    </div>
+    
+    <div class="form-group">
+      
+   <label for="message">YOUR MESSAGE:</label>
+   
+   <textarea 
+   id="message"
+   name="message" 
+   placeholder="Write your message here...."
+   rows="5"
+   required>
+   </textarea>
+   
+    </div>
+    
+    <button type="submit">Send Message</button>
+</form>
+
+<div class="success-popup" id="successPopup">
+    <div class="success-content">
+        <h2>☕ Message received!</h2>
+        <h1>🎉🤎✨</h1>
+        <p>Thank you for reaching out!</p>
+        <p>Your message has been sent successfully. We'll get back to you soon.</p>
+        <button type="button" id="closePopup">Lovely!</button>
+    </div>
+</div>
+   
+</section>
+
+<footer class="footer">
+
+    <h2>Brew & Co.</h2>
+
+    <p>Your daily cup of happiness.</p>
+
+  <a href="https://instagram.com/" target="_blank">
+    <i class="fa-brands fa-instagram"></i>
+</a>
+
+    <div class="footer-bottom">
+        <p>© 2026 Brew & Co. All rights reserved.</p>
+    </div>
+
+</footer>
+</body>
+</html>
