@@ -497,7 +497,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
         localStorage.setItem("brewCart", JSON.stringify(cart));
 
-        alert("Added to cart successfully! ☕");
 
         window.location.href = "cart.html";
 
