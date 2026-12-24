@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Drink Details | Brew & Co.</title>
+
+    <link rel="stylesheet" href="drink-details.css">
+
+    <script src="drink-details.js" defer></script>
+</head>
+
+<body>
+
+<a href="home.html#menu" class="back-link">
+    ← Back 
+</a>
+
+<main class="drink-container">
+
+    <div class="drink-image">
+      <img id="drinkImage" src="images/Iced-latte.JPEG" alt="Iced Latte">
+    </div>
+
+    <div class="drink-info">
+       <h1 id="drinkName">Iced Latte</h1>
+
+<p id="drinkDescription">
+    Chilled espresso blended with smooth milk for a refreshing coffee experience.
+</p>
+
+<h2 id="drinkPrice">₦2,500</h2>
+       
+   
+<div class="custom-options">
+
+    <div class="option-group">
+        <h3 id="optionTitle1">Choose your size</h3>
+        <div id="optionChoices1" class="option-choices"></div>
+    </div>
+
+    <div class="option-group">
+        <h3 id="optionTitle2">Choose your milk</h3>
+        <div id="optionChoices2" class="option-choices"></div>
+    </div>
+
+    <div class="option-group">
+        <h3 id="optionTitle3">Choose your extra</h3>
+        <div id="optionChoices3" class="option-choices"></div>
+    </div>
+
+</div>
+
+
+<div class="quantity-section">
+    <h3>Quantity</h3>
+<div class="quantity-control">
+    <button id="decreaseQty" type="button">−</button>
+
+    <span id="quantity">1</span>
+
+    <button id="increaseQty" type="button">+</button>
+</div>
+
+<button id="addToCart" type="button">
+    Add to Cart
+</button>
+
+    </div>
+
+</main>
+
+</body>
+
+</html>

@@ -1,0 +1,564 @@
+
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(to bottom, #F5EFE5, #E8D2BD);
+    font-family: Arial, sans-serif;
+    color: #493126;
+    min-height: 100vh;
+    padding-bottom: 110px;
+    overflow-x: hidden;
+}
+
+/* Header */
+.rewards-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 20px;
+    border-bottom: 1px solid #D2AD91;
+    gap: 15px;
+}
+
+.rewards-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    color: #493126;
+}
+
+.back-link {
+    color: #713D25;
+    font-size: 19px;
+    text-decoration: none;
+}
+
+/* Main Page */
+.rewards-page {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/* Heading */
+.rewards-heading {
+    margin-bottom: 25px;
+}
+
+.small-heading {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    color: #80543B;
+    margin-bottom: 10px;
+}
+
+.rewards-heading h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.rewards-heading > p:last-child {
+    font-size: 14px;
+    color: #80543B;
+    line-height: 1.6;
+}
+
+/* Main Reward Card */
+.reward-card {
+    background: linear-gradient(145deg, #80543B, #493126);
+    color: white;
+    border-radius: 22px;
+    padding: 23px 19px;
+    box-shadow: 0 8px 22px rgba(73, 49, 38, 0.2);
+    margin-bottom: 22px;
+}
+
+.reward-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+    gap: 15px;
+}
+
+.card-label {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #E8D2BD;
+    margin-bottom: 8px;
+}
+
+.reward-card-top h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+}
+
+.reward-icon {
+    font-size: 34px;
+    color: #D2AD91;
+    flex-shrink: 0;
+}
+
+/* Stamp Progress */
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 17px;
+    font-size: 13px;
+    gap: 10px;
+}
+
+.progress-info strong {
+    font-size: 16px;
+    color: #F1D4AD;
+}
+
+/* Stamp Grid */
+.stamp-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 13px 10px;
+    margin-bottom: 18px;
+}
+
+.stamp {
+    width: 100%;
+    aspect-ratio: 1;
+    max-width: 48px;
+    justify-self: center;
+    border: 1.5px dashed #D2AD91;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #E8D2BD;
+    font-size: 13px;
+    font-weight: bold;
+    background: rgba(255, 255, 255, 0.07);
+}
+
+.stamp.collected {
+    background: #D2AD91;
+    border: 1.5px solid #D2AD91;
+    color: #493126;
+}
+
+.stamp.collected::after {
+    content: "✓";
+    font-size: 17px;
+}
+
+/* Progress Message */
+.progress-message {
+    font-size: 12px;
+    color: #E8D2BD;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* Progress Bar */
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background: #D2AD91;
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+/* Reward Note */
+.reward-note {
+    font-size: 11px;
+    color: #E8D2BD;
+    line-height: 1.6;
+    text-align: center;
+    margin-top: 16px;
+}
+
+/* Free Coffee Card */
+.free-coffee-card {
+    background: #FFFFFF;
+    border-radius: 18px;
+    padding: 20px 16px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    flex-wrap: wrap;
+    box-shadow: 0 5px 18px rgba(73, 49, 38, 0.08);
+    margin-bottom: 28px;
+}
+
+.free-coffee-icon {
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    border-radius: 15px;
+    background: #F1E2D3;
+    color: #713D25;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+}
+
+.free-coffee-info {
+    flex: 1;
+    min-width: 130px;
+}
+
+.free-coffee-info .small-heading {
+    font-size: 9px;
+    margin-bottom: 5px;
+}
+
+.free-coffee-info h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.free-coffee-info p:last-child {
+    font-size: 11px;
+    color: #80543B;
+    line-height: 1.5;
+}
+
+/* Redeem Button */
+#redeemRewardBtn {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 12px;
+    background: #713D25;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+#redeemRewardBtn:disabled {
+    background: #D2C1B4;
+    color: #806D60;
+    cursor: not-allowed;
+}
+
+#redeemRewardBtn:not(:disabled):active {
+    transform: scale(0.98);
+}
+
+/* How Rewards Work */
+.how-rewards-work {
+    margin-bottom: 30px;
+}
+
+.how-rewards-work > h2,
+.rewards-history > h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.reward-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 17px 0;
+    border-bottom: 1px solid #D2AD91;
+}
+
+.step-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: bold;
+    color: #A47A5C;
+    flex-shrink: 0;
+}
+
+.reward-step h3 {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.reward-step p {
+    font-size: 12px;
+    color: #80543B;
+    line-height: 1.6;
+}
+
+/* Rewards History */
+.rewards-history {
+    margin-bottom: 20px;
+}
+
+#rewardsHistory {
+    background: #FFFFFF;
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 5px 18px rgba(73, 49, 38, 0.06);
+}
+
+.no-rewards {
+    color: #987A66;
+    font-size: 13px;
+    text-align: center;
+    line-height: 1.6;
+}
+
+/* Reward History Items */
+.reward-history-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 0;
+    border-bottom: 1px solid #F0E3D8;
+}
+
+.reward-history-item:last-child {
+    border-bottom: none;
+}
+
+.reward-history-item p {
+    font-size: 12px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+/* Bottom Navigation */
+.bottom-nav {
+    position: fixed;
+    bottom: 15px;
+    left: 15px;
+    right: 15px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #211812;
+    padding: 12px 8px;
+    border-radius: 22px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+    z-index: 1000;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    text-decoration: none;
+    color: #D2AD91;
+    padding: 10px 13px;
+    border-radius: 15px;
+}
+
+.nav-item i {
+    font-size: 20px;
+}
+
+.nav-item span {
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.nav-item.active {
+    background-color: #80543B;
+    color: #FFFFFF;
+}
+
+/* Small Phones */
+@media (max-width: 380px) {
+    .rewards-page {
+        padding: 25px 15px;
+    }
+
+    .rewards-heading h1 {
+        font-size: 28px;
+    }
+
+    .stamp-grid {
+        gap: 10px 7px;
+    }
+
+    .free-coffee-card {
+        padding: 17px 13px;
+    }
+
+    .nav-item {
+        padding: 9px 8px;
+    }
+
+    .nav-item span {
+        font-size: 10px;
+    }
+}
+
+/* Tablets */
+@media (min-width: 600px) {
+    .rewards-header {
+        padding: 24px 5%;
+    }
+
+    .rewards-page {
+        padding: 40px 35px;
+    }
+
+    .rewards-heading h1 {
+        font-size: 38px;
+    }
+
+    .reward-card {
+        padding: 30px;
+    }
+
+    .stamp-grid {
+        gap: 18px;
+    }
+
+    .stamp {
+        max-width: 58px;
+    }
+
+    .free-coffee-card {
+        padding: 25px;
+    }
+
+    .free-coffee-info h2 {
+        font-size: 21px;
+    }
+
+    .reward-step {
+        padding: 20px 0;
+    }
+
+    .reward-step h3 {
+        font-size: 15px;
+    }
+
+    .reward-step p {
+        font-size: 13px;
+    }
+
+    .bottom-nav {
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+        width: 85%;
+        max-width: 650px;
+    }
+}
+
+/* Laptops and Desktops */
+@media (min-width: 901px) {
+    .rewards-header {
+        padding: 25px 7%;
+    }
+
+    .rewards-page {
+        padding: 45px 30px;
+        display: grid;
+        grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+        gap: 25px 35px;
+        align-items: start;
+    }
+
+    .rewards-heading {
+        grid-column: 1 / -1;
+        margin-bottom: 5px;
+    }
+
+    .rewards-heading h1 {
+        font-size: 42px;
+    }
+
+    .reward-card {
+        padding: 32px;
+        margin-bottom: 0;
+    }
+
+    .reward-card-top h2 {
+        font-size: 27px;
+    }
+
+    .reward-icon {
+        font-size: 40px;
+    }
+
+    .stamp-grid {
+        gap: 20px;
+    }
+
+    .stamp {
+        max-width: 62px;
+        font-size: 15px;
+    }
+
+    .progress-message {
+        font-size: 13px;
+    }
+
+    .free-coffee-card {
+        padding: 25px;
+        margin-bottom: 0;
+    }
+
+    .free-coffee-info h2 {
+        font-size: 22px;
+    }
+
+    #redeemRewardBtn {
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    .how-rewards-work {
+        grid-column: 1;
+        margin-top: 5px;
+    }
+
+    .rewards-history {
+        grid-column: 2;
+        margin-top: 5px;
+    }
+
+    .bottom-nav {
+        width: 600px;
+    }
+}
+
+/* Extra Wide Screens */
+@media (min-width: 1200px) {
+    .rewards-page {
+        padding-top: 55px;
+        padding-bottom: 55px;
+        column-gap: 50px;
+    }
+
+    .reward-card {
+        padding: 38px;
+    }
+
+    .stamp {
+        max-width: 68px;
+    }
+}

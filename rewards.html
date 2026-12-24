@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Rewards | Brew & Co.</title>
+    <link rel="stylesheet" href="rewards.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <script src="rewards.js" defer></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="rewards-header">
+        <a href="profile.html" class="back-link">
+            <i class="fa-solid fa-arrow-left"></i>
+        </a>
+        <h2>Brew & Co.</h2>
+    </header>
+    <!-- Main Content -->
+    <main class="rewards-page">
+        <!-- Heading -->
+        <section class="rewards-heading">
+            <p class="small-heading">A LITTLE SOMETHING FOR YOU</p>
+            <h1>My Rewards</h1>
+            <p>Every cup brings you closer to something special.</p>
+        </section>
+        <!-- Rewards Card -->
+        <section class="reward-card">
+            <div class="reward-card-top">
+                <div>
+                    <p class="card-label">YOUR LOYALTY REWARDS</p>
+                    <h2>Brewing Rewards</h2>
+                </div>
+                <i class="fa-solid fa-award reward-icon"></i>
+            </div>
+            <div class="stamp-progress">
+                <div class="progress-info">
+                    <span>Your coffee stamps</span>
+                    <strong>
+                        <span id="stampCount">0</span>/10
+                    </strong>
+                </div>
+                <!-- Ten Stamp Slots -->
+                <div class="stamp-grid" id="stampGrid">
+                    <div class="stamp">1</div>
+                    <div class="stamp">2</div>
+                    <div class="stamp">3</div>
+                    <div class="stamp">4</div>
+                    <div class="stamp">5</div>
+                    <div class="stamp">6</div>
+                    <div class="stamp">7</div>
+                    <div class="stamp">8</div>
+                    <div class="stamp">9</div>
+                    <div class="stamp">10</div>
+                </div>
+                <p class="progress-message" id="progressMessage">
+                    Buy a coffee and start collecting stamps!
+                </p>
+            </div>
+            <!-- Progress Bar -->
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <p class="reward-note">
+                Collect 10 stamps and enjoy one free coffee of your choice!
+            </p>
+        </section>
+        <!-- Free Coffee Reward -->
+        <section class="free-coffee-card">
+            <div class="free-coffee-icon">
+                <i class="fa-solid fa-mug-hot"></i>
+            </div>
+            <div class="free-coffee-info">
+                <p class="small-heading">YOUR NEXT TREAT</p>
+                <h2>One Free Coffee</h2>
+                <p id="rewardStatus">
+                    10 stamps unlock your free coffee.
+                </p>
+            </div>
+            <button id="redeemRewardBtn" disabled>
+                Redeem Reward
+            </button>
+        </section>
+        <!-- How It Works -->
+        <section class="how-rewards-work">
+            <h2>How it works</h2>
+            <div class="reward-step">
+                <span class="step-number">01</span>
+                <div>
+                    <h3>Buy your favourite coffee</h3>
+                    <p>Every drink you purchase earns one stamp.</p>
+                </div>
+            </div>
+            <div class="reward-step">
+                <span class="step-number">02</span>
+                <div>
+                    <h3>Collect 10 stamps</h3>
+                    <p>Watch your rewards grow with every drink.</p>
+                </div>
+            </div>
+            <div class="reward-step">
+                <span class="step-number">03</span>
+                <div>
+                    <h3>Enjoy a free coffee</h3>
+                    <p>Choose any coffee on our menu when you unlock your reward.</p>
+                </div>
+            </div>
+        </section>
+        <!-- Rewards History -->
+        <section class="rewards-history">
+            <h2>Rewards History</h2>
+            <div id="rewardsHistory">
+                <p class="no-rewards">
+                    Your reward activity will appear here.
+                </p>
+            </div>
+        </section>
+    </main>
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <a href="home.html" class="nav-item">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+        <a href="home.html#menu" class="nav-item">
+            <i class="fa-solid fa-mug-hot"></i>
+            <span>Menu</span>
+        </a>
+        <a href="cart.html" class="nav-item">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>Cart</span>
+        </a>
+        <a href="profile.html" class="nav-item active">
+            <i class="fa-regular fa-user"></i>
+            <span>Profile</span>
+        </a>
+    </nav>
+</body>
+</html>

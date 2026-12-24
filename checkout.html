@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | Brew & Co.</title>
+
+    <link rel="stylesheet" href="checkout.css">
+
+    <script src="checkout.js" defer></script>
+</head>
+
+<body>
+<header class="checkout-header">
+
+    <a href="cart.html" class="back-link">
+        ← Back to Cart
+    </a>
+
+    <h1>Brew & Co.</h1>
+
+<hr class="header-line">
+
+</header>
+
+<main class="checkout-container">
+
+    <div class="checkout-heading">
+        <h2>Checkout</h2>
+        <p>Complete your order</p>
+    </div>
+
+    <section class="order-method">
+
+        <h3>How would you like your order?</h3>
+
+        <div class="method-options">
+
+            <button type="button">Dine In</button>
+
+            <button type="button">Takeaway</button>
+
+            <button type="button">Delivery</button>
+
+        </div>
+
+    </section>
+    
+    <section class="customer-details" id="customerDetails">
+
+    <h3>Select your table</h3>
+
+    <div class="table-options">
+
+        <button type="button">Table 1</button>
+        <button type="button">Table 2</button>
+        <button type="button">Table 3</button>
+        <button type="button">Table 4</button>
+        <button type="button">Table 5</button>
+        <button type="button">Table 6</button>
+
+    </div>
+    
+    <div class="notes-section">
+
+    <h3>Additional notes</h3>
+
+    <textarea
+        id="orderNotes"
+        placeholder="Any special request?">
+    </textarea>
+
+</div>
+
+</section>
+
+<section class="order-summary">
+
+    <h3>Your Order</h3>
+
+    <div id="checkoutItems">
+        <!-- Cart items will appear here -->
+    </div>
+
+    <hr>
+
+    <div class="summary-row">
+        <span>Subtotal</span>
+        <span id="checkoutSubtotal">₦0</span>
+    </div>
+
+    <div class="summary-row">
+        <span>Delivery fee</span>
+        <span id="checkoutDelivery">Calculated at checkout</span>
+    </div>
+
+    <hr>
+
+    <div class="summary-total">
+        <span>Total</span>
+        <span id="checkoutTotal">₦0</span>
+    </div>
+
+</section>
+
+<button type="button" class="place-order-btn" id="placeOrderBtn">
+    Place Order →
+</button>
+</main>
+
+
+</body>
+
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | Brew & Co.</title>
+    <link rel="stylesheet" href="profile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="profile.js" defer></script>
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="profile-header">
+        <a href="home.html" class="back-link">
+            <i class="fa-solid fa-arrow-left"></i>
+            Back
+        </a>
+        <h1>Brew & Co.<span>☕</span></h1>
+    </header>
+    <!-- MAIN PROFILE -->
+    <main class="profile-container">
+        <div class="profile-heading">
+            <span>YOUR ACCOUNT</span>
+            <h2>My Profile</h2>
+            <p>Manage your coffee experience.</p>
+        </div>
+        <!-- GUEST PROFILE -->
+        <section id="guestProfile" class="guest-profile" hidden>
+            <div class="guest-icon">
+                <i class="fa-regular fa-user"></i>
+            </div>
+            <h2>Welcome to Brew & Co.</h2>
+            <p>
+                Create an account to enjoy a more personal
+                coffee experience, save your details and
+                keep track of your orders.
+            </p>
+            <a href="index.html" class="signup-btn">
+                Create Account
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <p class="signin-text">
+                Already have an account?
+                <a href="index.html">Sign In</a>
+            </p>
+        </section>
+        <!-- SIGNED-IN CUSTOMER PROFILE -->
+        <section id="customerProfile" hidden>
+            <!-- CUSTOMER DETAILS -->
+            <div class="customer-welcome">
+                <div class="customer-avatar">
+                    <i class="fa-regular fa-user"></i>
+                </div>
+                <div>
+                    <span>WELCOME BACK</span>
+                    <h2>Hello, <span id="profileName">Customer</span>!</h2>
+                    <p>Your coffee journey continues here.</p>
+                </div>
+            </div>
+            <!-- PERSONAL INFORMATION -->
+            <section class="profile-card">
+                <div class="card-heading">
+                    <h3>Personal Information</h3>
+                    <button type="button" id="editProfileBtn">
+                        <i class="fa-solid fa-pen"></i>
+                        Edit
+                    </button>
+                </div>
+                <div class="profile-info">
+                    <div class="info-item">
+                        <span>FULL NAME</span>
+                        <p id="displayName">Not available</p>
+                    </div>
+                    <div class="info-item">
+                        <span>EMAIL ADDRESS</span>
+                        <p id="displayEmail">Not available</p>
+                    </div>
+                    <div class="info-item">
+                        <span>PHONE NUMBER</span>
+                        <p id="displayPhone">Not added yet</p>
+                    </div>
+                </div>
+                <!-- EDIT PROFILE FORM -->
+                <form id="editProfileForm" hidden>
+                    <div class="form-group">
+                        <label for="editName">Full Name</label>
+                        <input
+                            type="text"
+                            id="editName"
+                            name="fullName"
+                            placeholder="Enter your full name"
+                        >
+                    </div>
+                    <div class="form-group">
+                        <label for="editPhone">Phone Number</label>
+                        <input
+                            type="tel"
+                            id="editPhone"
+                            name="phone"
+                            placeholder="Enter your phone number"
+                        >
+                    </div>
+                    <button type="submit" class="save-profile-btn">
+                        Save Changes
+                    </button>
+                    <button type="button" id="cancelEditBtn" class="cancel-btn">
+                        Cancel
+                    </button>
+                </form>
+            </section>
+            <!-- MY ORDERS -->
+            <a href="my-orders.html" class="profile-menu-card">
+                <div class="menu-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                </div>
+                <div class="menu-text">
+                    <h3>My Orders</h3>
+                    <p>View your previous orders.</p>
+                </div>
+                <i class="fa-solid fa-chevron-right"></i>
+            </a>
+            <!-- MY REWARDS -->
+            <a href="rewards.html" class="profile-menu-card">
+                <div class="menu-icon">
+                    <i class="fa-solid fa-gift"></i>
+                </div>
+                <div class="menu-text">
+                    <h3>My Rewards</h3>
+                    <p>Track your stamps and free coffee rewards.</p>
+                </div>
+                <i class="fa-solid fa-chevron-right"></i>
+            </a>
+            <!-- HELP AND SUPPORT -->
+            <a href="home.html#Contact" class="profile-menu-card">
+                <div class="menu-icon">
+                    <i class="fa-solid fa-headset"></i>
+                </div>
+                <div class="menu-text">
+                    <h3>Help & Support</h3>
+                    <p>We're always happy to help.</p>
+                </div>
+                <i class="fa-solid fa-chevron-right"></i>
+            </a>
+            <!-- SIGN OUT -->
+            <button type="button" id="signOutBtn" class="signout-btn">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Sign Out
+            </button>
+            <div id="logoutModal" class="logout-modal" hidden>
+    <div class="logout-box">
+        <h3>Leaving so soon?</h3>
+        <p>Are you sure you want to sign out of Brew & Co.?</p>
+
+        <div class="logout-actions">
+            <button id="cancelLogout">Cancel</button>
+            <button id="confirmLogout">Yes, Sign Out</button>
+        </div>
+    </div>
+</div>
+        </section>
+    </main>
+    <!-- FOOTER -->
+    <footer class="profile-footer">
+        <h3>Brew & Co. ☕</h3>
+        <p>Your favourite coffee moments start here.</p>
+        <span>© 2026 Brew & Co. All rights reserved.</span>
+    </footer>
+</body>
+</html>

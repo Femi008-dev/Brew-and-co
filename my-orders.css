@@ -1,0 +1,689 @@
+
+/* MY ORDERS STYLESHEET */
+
+/* 1. GENERAL STYLES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(to bottom, #F5EFE5, #E8D2BD);
+    font-family: Arial, sans-serif;
+    color: #493126;
+    min-height: 100vh;
+    padding-bottom: 110px;
+    overflow-x: hidden;
+}
+
+/* 2. HEADER */
+
+.orders-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 22px 25px;
+    border-bottom: 1px solid #D2AD91;
+}
+
+.orders-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    color: #493126;
+}
+
+.back-link {
+    color: #713D25;
+    font-size: 19px;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+/* 3. MAIN PAGE */
+
+.orders-page {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/* 4. HEADING */
+
+.orders-heading {
+    margin-bottom: 28px;
+}
+
+.small-heading {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    color: #80543B;
+    margin-bottom: 10px;
+}
+
+.orders-heading h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.orders-heading p:last-child {
+    font-size: 14px;
+    color: #80543B;
+    line-height: 1.6;
+}
+
+/* 5. ORDER FILTERS */
+
+.order-filters {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    margin-bottom: 25px;
+    padding-bottom: 8px;
+    scrollbar-width: thin;
+}
+
+.filter-btn {
+    flex-shrink: 0;
+    border: 1px solid #D2AD91;
+    background: transparent;
+    color: #713D25;
+    padding: 11px 17px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.filter-btn.active {
+    background: #713D25;
+    color: white;
+    border-color: #713D25;
+}
+
+/* 6. ORDERS CONTAINER */
+
+.orders-container {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    min-width: 0;
+}
+
+/* 7. INDIVIDUAL ORDER CARD */
+
+.order-card {
+    background: #FFFFFF;
+    border-radius: 18px;
+    padding: 19px;
+    box-shadow: 0 5px 18px rgba(73, 49, 38, 0.08);
+    border: 1px solid rgba(210, 173, 145, 0.5);
+    min-width: 0;
+}
+
+/* Order Header */
+
+.order-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 13px;
+}
+
+.order-number {
+    font-size: 12px;
+    font-weight: bold;
+    color: #493126;
+    overflow-wrap: anywhere;
+}
+
+.order-date {
+    font-size: 11px;
+    color: #987A66;
+    margin-top: 5px;
+}
+
+/* 8. ORDER STATUS */
+
+.order-status {
+    font-size: 10px;
+    font-weight: bold;
+    padding: 7px 10px;
+    border-radius: 20px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.status-active {
+    background: #FFF0D8;
+    color: #A36A19;
+}
+
+.status-completed {
+    background: #E5F3E7;
+    color: #397346;
+}
+
+/* 9. ORDER ITEMS */
+
+.order-items {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 15px 0;
+    border-top: 1px solid #F0E5DB;
+    border-bottom: 1px solid #F0E5DB;
+}
+
+.order-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+.order-item img {
+    width: 58px;
+    height: 58px;
+    object-fit: cover;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.order-item-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.order-item-info h4 {
+    font-size: 13px;
+    margin-bottom: 5px;
+    color: #493126;
+    overflow-wrap: anywhere;
+}
+
+.order-item-info p {
+    font-size: 11px;
+    color: #987A66;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.order-item-price {
+    font-size: 12px;
+    font-weight: bold;
+    color: #713D25;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+/* 10. ORDER BOTTOM */
+
+.order-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding-top: 15px;
+}
+
+.order-method {
+    font-size: 11px;
+    color: #80543B;
+}
+
+.order-total {
+    font-size: 15px;
+    font-weight: bold;
+    color: #493126;
+    white-space: nowrap;
+}
+
+/* 11. EMPTY ORDERS */
+
+.empty-orders {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.empty-icon {
+    width: 75px;
+    height: 75px;
+    background: #E8D2BD;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px;
+    font-size: 30px;
+    color: #713D25;
+}
+
+.empty-orders h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.empty-orders p {
+    color: #80543B;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+.browse-btn {
+    display: inline-block;
+    background: #713D25;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.browse-btn:hover {
+    background: #493126;
+    transform: translateY(-2px);
+}
+
+/* 12. BOTTOM NAVIGATION */
+
+.bottom-nav {
+    position: fixed;
+    bottom: 15px;
+    left: 15px;
+    right: 15px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #211812;
+    padding: 12px 8px;
+    border-radius: 22px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+    z-index: 1000;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    text-decoration: none;
+    color: #D2AD91;
+    padding: 10px 13px;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.nav-item i {
+    font-size: 20px;
+}
+
+.nav-item span {
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.nav-item.active {
+    background-color: #80543B;
+    color: #FFFFFF;
+}
+
+/* 13. TABLET RESPONSIVE DESIGN */
+
+@media (min-width: 600px) and (max-width: 900px) {
+
+    .orders-header {
+        padding: 25px 35px;
+    }
+
+    .orders-page {
+        max-width: 760px;
+        padding: 38px 30px;
+    }
+
+    .orders-heading h1 {
+        font-size: 36px;
+    }
+
+    .order-card {
+        padding: 23px;
+        border-radius: 20px;
+    }
+
+    .order-item img {
+        width: 68px;
+        height: 68px;
+    }
+
+    .order-item-info h4 {
+        font-size: 14px;
+    }
+
+    .order-item-info p {
+        font-size: 12px;
+    }
+
+    .order-item-price {
+        font-size: 13px;
+    }
+
+    .order-status {
+        font-size: 11px;
+        padding: 8px 12px;
+    }
+
+    .bottom-nav {
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+        width: min(600px, calc(100% - 50px));
+        padding: 13px 15px;
+    }
+
+    .nav-item {
+        padding: 11px 20px;
+    }
+}
+
+/* 14. LAPTOP AND DESKTOP RESPONSIVE DESIGN */
+
+@media (min-width: 901px) {
+
+    .orders-header {
+        padding: 25px 6%;
+    }
+
+    .orders-header h2 {
+        font-size: 26px;
+    }
+
+    .orders-page {
+        max-width: 950px;
+        padding: 45px 35px;
+    }
+
+    .orders-heading {
+        margin-bottom: 35px;
+    }
+
+    .orders-heading h1 {
+        font-size: 38px;
+    }
+
+    .orders-heading p:last-child {
+        font-size: 15px;
+    }
+
+    .order-filters {
+        gap: 13px;
+        margin-bottom: 30px;
+    }
+
+    .filter-btn {
+        padding: 12px 21px;
+        font-size: 13px;
+    }
+
+    .orders-container {
+        gap: 22px;
+    }
+
+    .order-card {
+        padding: 25px;
+        border-radius: 20px;
+    }
+
+    .order-number {
+        font-size: 13px;
+    }
+
+    .order-date {
+        font-size: 12px;
+    }
+
+    .order-items {
+        gap: 15px;
+        padding: 18px 0;
+    }
+
+    .order-item img {
+        width: 75px;
+        height: 75px;
+        border-radius: 14px;
+    }
+
+    .order-item-info h4 {
+        font-size: 15px;
+    }
+
+    .order-item-info p {
+        font-size: 12px;
+    }
+
+    .order-item-price {
+        font-size: 14px;
+    }
+
+    .order-status {
+        font-size: 11px;
+        padding: 8px 13px;
+    }
+
+    .order-method {
+        font-size: 12px;
+    }
+
+    .order-total {
+        font-size: 17px;
+    }
+
+    .bottom-nav {
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+        width: min(650px, calc(100% - 60px));
+        padding: 14px 20px;
+        bottom: 20px;
+    }
+
+    .nav-item {
+        padding: 12px 25px;
+    }
+
+    .nav-item i {
+        font-size: 21px;
+    }
+
+    .nav-item span {
+        font-size: 12px;
+    }
+
+    .empty-orders {
+        padding: 60px 30px;
+    }
+}
+
+/* 15. SMALL PHONE ADJUSTMENTS */
+
+@media (max-width: 480px) {
+
+    .orders-header {
+        padding: 18px 16px;
+    }
+
+    .orders-header h2 {
+        font-size: 21px;
+    }
+
+    .back-link {
+        font-size: 17px;
+    }
+
+    .orders-page {
+        padding: 25px 15px;
+    }
+
+    .orders-heading h1 {
+        font-size: 30px;
+    }
+
+    .orders-heading p:last-child {
+        font-size: 13px;
+    }
+
+    .order-filters {
+        gap: 8px;
+        margin-bottom: 22px;
+    }
+
+    .filter-btn {
+        padding: 10px 14px;
+        font-size: 11px;
+    }
+
+    .orders-container {
+        gap: 15px;
+    }
+
+    .order-card {
+        padding: 14px;
+        border-radius: 16px;
+    }
+
+    .order-top {
+        gap: 8px;
+    }
+
+    .order-number {
+        font-size: 11px;
+    }
+
+    .order-date {
+        font-size: 10px;
+    }
+
+    .order-status {
+        font-size: 9px;
+        padding: 6px 8px;
+    }
+
+    .order-item {
+        gap: 9px;
+    }
+
+    .order-item img {
+        width: 52px;
+        height: 52px;
+        border-radius: 10px;
+    }
+
+    .order-item-info h4 {
+        font-size: 12px;
+    }
+
+    .order-item-info p {
+        font-size: 10px;
+    }
+
+    .order-item-price {
+        font-size: 11px;
+    }
+
+    .order-method {
+        font-size: 10px;
+    }
+
+    .order-total {
+        font-size: 13px;
+    }
+
+    .empty-orders {
+        padding: 35px 15px;
+    }
+
+    .empty-orders h2 {
+        font-size: 21px;
+    }
+
+    .bottom-nav {
+        left: 10px;
+        right: 10px;
+        bottom: 12px;
+        padding: 10px 5px;
+    }
+
+    .nav-item {
+        padding: 9px 10px;
+    }
+
+    .nav-item i {
+        font-size: 18px;
+    }
+
+    .nav-item span {
+        font-size: 10px;
+    }
+}
+
+/* 16. VERY SMALL PHONES */
+
+@media (max-width: 380px) {
+
+    .orders-heading h1 {
+        font-size: 28px;
+    }
+
+    .orders-page {
+        padding: 22px 12px;
+    }
+
+    .order-card {
+        padding: 12px;
+    }
+
+    .order-item img {
+        width: 46px;
+        height: 46px;
+    }
+
+    .order-item {
+        gap: 7px;
+    }
+
+    .order-item-info h4 {
+        font-size: 11px;
+    }
+
+    .order-item-info p {
+        font-size: 9px;
+    }
+
+    .order-item-price {
+        font-size: 10px;
+    }
+
+    .order-status {
+        font-size: 8px;
+        padding: 5px 7px;
+    }
+
+    .nav-item {
+        padding: 8px 7px;
+    }
+
+    .nav-item span {
+        font-size: 9px;
+    }
+}

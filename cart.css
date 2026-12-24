@@ -1,0 +1,600 @@
+
+/* =====================================
+   BREW & CO. - CART PAGE
+   Responsive Stylesheet
+===================================== */
+
+
+/* 1. GENERAL RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #F5EFE5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    color: #493126;
+    min-height: 100vh;
+}
+
+
+/* 2. CART HEADER */
+
+.cart-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.back-link {
+    color: #713D25;
+    font-size: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.cart-header h1 {
+    font-size: 25px;
+    color: #493126;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+/* 3. CART SUBTITLE */
+
+.cart-subtitle {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #A67C5B;
+    margin-bottom: 18px;
+}
+
+
+/* 4. CART ITEM CARD */
+
+.cart-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #FFF9F2;
+    padding: 12px;
+    border-radius: 18px;
+    margin-bottom: 18px;
+    box-shadow: 0 4px 12px rgba(73, 49, 38, 0.06);
+    min-width: 0;
+}
+
+
+/* 5. CART IMAGE */
+
+.cart-image {
+    flex-shrink: 0;
+}
+
+.cart-image img {
+    width: 100px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 13px;
+    display: block;
+}
+
+
+/* 6. CART INFORMATION */
+
+.cart-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.cart-info h3 {
+    font-size: 16px;
+    color: #493126;
+    margin-bottom: 6px;
+    overflow-wrap: anywhere;
+}
+
+.cart-info p {
+    font-size: 12px;
+    color: #A67C5B;
+    margin-bottom: 10px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.cart-info h4 {
+    font-size: 15px;
+    color: #713D25;
+    margin-bottom: 12px;
+}
+
+
+/* 7. QUANTITY CONTROLS */
+
+.cart-quantity {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.cart-quantity button {
+    width: 28px;
+    height: 28px;
+    border: 1px solid #D2AD91;
+    border-radius: 8px;
+    background-color: transparent;
+    color: #713D25;
+    font-size: 17px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.cart-quantity button:hover {
+    background-color: #EADBCB;
+}
+
+.cart-quantity span {
+    font-size: 14px;
+    font-weight: bold;
+    color: #493126;
+}
+
+
+/* 8. DELETE BUTTON */
+
+.delete-btn {
+    border: none;
+    background: transparent;
+    color: #C66B63;
+    font-size: 17px;
+    cursor: pointer;
+    align-self: flex-end;
+    margin: 0 9px 5px 0;
+    flex-shrink: 0;
+    transition: color 0.2s ease;
+}
+
+.delete-btn:hover {
+    color: #A83232;
+}
+
+
+/* 9. CART TOTAL */
+
+.cart-total {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #FFF9F2;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(73, 49, 38, 0.05);
+}
+
+.cart-total hr {
+    border: none;
+    border-top: 1.5px solid #D2AD91;
+    margin: 18px 0;
+}
+
+.subtotal,
+.delivery-fee,
+.total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.subtotal {
+    color: #493126;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.delivery-fee {
+    color: #A67C5B;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.total {
+    color: #493126;
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+
+/* 10. CHECKOUT BUTTON */
+
+.checkout-btn {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 14px;
+    background-color: #713D25;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.3s ease,
+                transform 0.2s ease;
+}
+
+.checkout-btn:hover {
+    background-color: #8B5638;
+}
+
+.checkout-btn:active {
+    transform: scale(0.98);
+}
+
+
+/* =====================================
+   TABLET RESPONSIVENESS
+   601px - 900px
+===================================== */
+
+@media (min-width: 601px) {
+
+    body {
+        padding: 30px 5%;
+    }
+
+    .cart-header {
+        margin-bottom: 35px;
+    }
+
+    .cart-header h1 {
+        font-size: 30px;
+    }
+
+    .cart-subtitle {
+        font-size: 13px;
+    }
+
+    .cart-card {
+        padding: 18px;
+        gap: 20px;
+        border-radius: 20px;
+    }
+
+    .cart-image img {
+        width: 125px;
+        height: 125px;
+    }
+
+    .cart-info h3 {
+        font-size: 18px;
+    }
+
+    .cart-info p {
+        font-size: 14px;
+    }
+
+    .cart-info h4 {
+        font-size: 17px;
+    }
+
+    .cart-quantity button {
+        width: 32px;
+        height: 32px;
+    }
+
+    .delete-btn {
+        font-size: 19px;
+        margin-right: 12px;
+    }
+
+    .cart-total {
+        padding: 25px;
+        max-width: 650px;
+        margin-left: auto;
+    }
+
+    .subtotal {
+        font-size: 18px;
+    }
+
+    .total {
+        font-size: 20px;
+    }
+
+    .checkout-btn {
+        padding: 18px;
+        font-size: 17px;
+    }
+}
+
+
+/* =====================================
+   LAPTOP AND DESKTOP
+   901px upwards
+===================================== */
+
+@media (min-width: 901px) {
+
+    body {
+        padding: 40px 7%;
+    }
+
+    .cart-header {
+        max-width: 1200px;
+        margin: 0 auto 40px;
+    }
+
+    .cart-header h1 {
+        font-size: 34px;
+    }
+
+    .cart-subtitle {
+        font-size: 13px;
+        margin-bottom: 22px;
+    }
+
+    /*
+       Main cart layout.
+       Cart items on the left,
+       order summary on the right.
+    */
+
+    .cart-items {
+        min-width: 0;
+    }
+
+    body:has(.cart-items) {
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+
+    .cart-card {
+        padding: 20px;
+        gap: 22px;
+        border-radius: 20px;
+        margin-bottom: 20px;
+    }
+
+    .cart-image img {
+        width: 140px;
+        height: 140px;
+        border-radius: 15px;
+    }
+
+    .cart-info h3 {
+        font-size: 19px;
+    }
+
+    .cart-info p {
+        font-size: 14px;
+    }
+
+    .cart-info h4 {
+        font-size: 17px;
+    }
+
+    .cart-quantity {
+        gap: 15px;
+    }
+
+    .cart-quantity button {
+        width: 34px;
+        height: 34px;
+        font-size: 19px;
+    }
+
+    .cart-quantity span {
+        font-size: 15px;
+    }
+
+    .delete-btn {
+        font-size: 19px;
+        margin-right: 12px;
+    }
+
+    .cart-total {
+        padding: 28px;
+        max-width: 450px;
+        margin-top: 25px;
+    }
+
+    .subtotal,
+    .delivery-fee {
+        font-size: 17px;
+    }
+
+    .total {
+        font-size: 21px;
+    }
+
+    .checkout-btn {
+        padding: 18px;
+        font-size: 17px;
+    }
+}
+
+
+/* =====================================
+   LARGE DESKTOP
+   1200px upwards
+===================================== */
+
+@media (min-width: 1200px) {
+
+    body {
+        padding-left: 8%;
+        padding-right: 8%;
+    }
+
+    .cart-header {
+        max-width: 1250px;
+    }
+
+    .cart-card {
+        padding: 22px;
+    }
+
+    .cart-image img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .cart-total {
+        max-width: 480px;
+        padding: 32px;
+    }
+}
+
+
+/* =====================================
+   SMALL PHONE RESPONSIVENESS
+   480px and below
+===================================== */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 18px 15px;
+    }
+
+    .cart-header {
+        gap: 15px;
+        margin-bottom: 25px;
+    }
+
+    .back-link {
+        font-size: 18px;
+    }
+
+    .cart-header h1 {
+        font-size: 23px;
+    }
+
+    .cart-card {
+        gap: 10px;
+        padding: 10px;
+        border-radius: 15px;
+    }
+
+    .cart-image img {
+        width: 85px;
+        height: 100px;
+    }
+
+    .cart-info h3 {
+        font-size: 14px;
+    }
+
+    .cart-info p {
+        font-size: 11px;
+    }
+
+    .cart-info h4 {
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    .cart-quantity {
+        gap: 9px;
+    }
+
+    .cart-quantity button {
+        width: 26px;
+        height: 26px;
+        font-size: 15px;
+    }
+
+    .cart-quantity span {
+        font-size: 13px;
+    }
+
+    .delete-btn {
+        font-size: 16px;
+        margin-right: 5px;
+    }
+
+    .cart-total {
+        padding: 17px;
+        margin-top: 25px;
+    }
+
+    .subtotal {
+        font-size: 16px;
+    }
+
+    .delivery-fee {
+        font-size: 14px;
+    }
+
+    .total {
+        font-size: 17px;
+    }
+
+    .checkout-btn {
+        padding: 15px;
+        font-size: 15px;
+    }
+}
+
+
+/* EXTRA SMALL PHONES */
+
+@media (max-width: 360px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    .cart-header h1 {
+        font-size: 21px;
+    }
+
+    .cart-card {
+        gap: 8px;
+        padding: 9px;
+    }
+
+    .cart-image img {
+        width: 72px;
+        height: 90px;
+    }
+
+    .cart-info h3 {
+        font-size: 13px;
+    }
+
+    .cart-info p {
+        font-size: 10px;
+    }
+
+    .cart-info h4 {
+        font-size: 13px;
+    }
+
+    .cart-quantity {
+        gap: 7px;
+    }
+
+    .cart-quantity button {
+        width: 24px;
+        height: 24px;
+    }
+
+    .delete-btn {
+        font-size: 14px;
+        margin-right: 2px;
+    }
+
+}

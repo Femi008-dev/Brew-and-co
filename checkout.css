@@ -1,0 +1,588 @@
+
+/* Checkout Stylesheet */
+
+/* 1. General Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        to bottom,
+        #F5EFE5,
+        #E8D2BD
+    );
+    min-height: 100vh;
+    color: #493126;
+    padding: 20px;
+}
+
+/* 2. Header */
+
+.checkout-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0 20px;
+    gap: 15px;
+}
+
+.back-link {
+    text-decoration: none;
+    color: #493126;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.checkout-header h1 {
+    font-size: 22px;
+    color: #713D25;
+    margin: 0;
+    text-align: right;
+}
+
+.header-line {
+    border: none;
+    height: 1px;
+    background-color: #D2AD91;
+    margin-bottom: 30px;
+}
+
+/* 3. Main Container */
+
+.checkout-container {
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+/* 4. Checkout Heading */
+
+.checkout-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.checkout-heading h2 {
+    font-size: 32px;
+    color: #493126;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.checkout-heading p {
+    font-size: 14px;
+    color: #80543B;
+    line-height: 1.6;
+}
+
+/* 5. Main Sections */
+
+.order-method,
+.customer-details,
+.order-summary {
+    background-color: #FFFFFF;
+    padding: 22px;
+    border-radius: 16px;
+    margin-bottom: 22px;
+    box-shadow: 0 5px 15px rgba(73, 49, 38, 0.07);
+    min-width: 0;
+}
+
+.order-method h3,
+.customer-details h3,
+.order-summary h3 {
+    font-size: 17px;
+    margin-bottom: 18px;
+    color: #493126;
+}
+
+/* 6. Order Method Buttons */
+
+.method-options {
+    display: flex;
+    gap: 10px;
+}
+
+.method-options button {
+    flex: 1;
+    min-width: 0;
+    padding: 13px 5px;
+    border: 1px solid #D2AD91;
+    border-radius: 10px;
+    background-color: #F5EFE5;
+    color: #493126;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.method-options button.active {
+    background-color: #713D25;
+    color: #FFFFFF;
+    border-color: #713D25;
+}
+
+/* 7. Table Selection */
+
+.table-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.table-options button {
+    padding: 14px 5px;
+    border: 1px solid #D2AD91;
+    border-radius: 10px;
+    background-color: #F5EFE5;
+    color: #493126;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.table-options button.active {
+    background-color: #713D25;
+    color: #FFFFFF;
+    border-color: #713D25;
+}
+
+/* 8. Customer Details Fields */
+
+.notes-section {
+    margin-top: 28px;
+}
+
+.notes-section label {
+    display: block;
+    font-size: 15px;
+    font-weight: 700;
+    color: #713D25;
+    margin-top: 24px;
+    margin-bottom: 12px;
+    letter-spacing: 0.3px;
+}
+
+.notes-section input,
+.notes-section textarea {
+    display: block;
+    width: 100%;
+    min-height: 52px;
+    padding: 15px 16px;
+    border: 1.5px solid #D2AD91;
+    border-radius: 12px;
+    background-color: #F5EFE5;
+    color: #493126;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 500;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.notes-section input:focus,
+.notes-section textarea:focus {
+    border-color: #713D25;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 12px rgba(73, 49, 38, 0.08);
+}
+
+.notes-section input::placeholder,
+.notes-section textarea::placeholder {
+    color: #A18B7B;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.notes-section textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+/* Additional Notes */
+
+.notes-section textarea {
+    font-weight: 400;
+}
+
+/* 9. Order Summary */
+
+.order-summary hr {
+    border: none;
+    height: 1px;
+    background-color: #E8D4C2;
+    margin: 18px 0;
+}
+
+.summary-row,
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    font-size: 14px;
+    margin: 15px 0;
+}
+
+.summary-total {
+    font-size: 17px;
+    font-weight: 700;
+    color: #493126;
+}
+
+#checkoutTotal {
+    color: #713D25;
+    font-size: 21px;
+}
+
+/* 10. Checkout Items */
+
+.checkout-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin: 15px 0;
+    min-width: 0;
+}
+
+.checkout-item img {
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.checkout-item-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.checkout-item-info h4 {
+    font-size: 14px;
+    margin-bottom: 5px;
+    overflow-wrap: anywhere;
+}
+
+.checkout-item-info p {
+    font-size: 12px;
+    color: #80543B;
+    margin-top: 4px;
+    line-height: 1.5;
+}
+
+.checkout-item-price {
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* 11. Place Order Button */
+
+.place-order-btn {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 12px;
+    background-color: #713D25;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 5px 12px rgba(73, 49, 38, 0.2);
+    transition: 0.3s ease;
+}
+
+.place-order-btn:hover {
+    background-color: #493126;
+    transform: translateY(-2px);
+}
+
+/* 12. Tablet Responsive Design */
+
+@media (min-width: 600px) and (max-width: 900px) {
+
+    body {
+        padding: 28px;
+    }
+
+    .checkout-container {
+        max-width: 720px;
+    }
+
+    .checkout-header h1 {
+        font-size: 24px;
+    }
+
+    .checkout-heading h2 {
+        font-size: 34px;
+    }
+
+    .order-method,
+    .customer-details,
+    .order-summary {
+        padding: 26px;
+        margin-bottom: 25px;
+    }
+
+    .method-options {
+        gap: 14px;
+    }
+
+    .method-options button {
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    .table-options {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+    }
+
+    .checkout-item img {
+        width: 75px;
+        height: 75px;
+    }
+}
+
+/* 13. Laptop and Desktop Responsive Design */
+
+@media (min-width: 901px) {
+
+    body {
+        padding: 30px 45px;
+    }
+
+    .checkout-container {
+        max-width: 850px;
+    }
+
+    .checkout-header h1 {
+        font-size: 25px;
+    }
+
+    .checkout-heading {
+        margin-bottom: 38px;
+    }
+
+    .checkout-heading h2 {
+        font-size: 36px;
+    }
+
+    .checkout-heading p {
+        font-size: 15px;
+    }
+
+    .order-method,
+    .customer-details,
+    .order-summary {
+        padding: 30px;
+        margin-bottom: 26px;
+        border-radius: 18px;
+    }
+
+    .order-method h3,
+    .customer-details h3,
+    .order-summary h3 {
+        font-size: 19px;
+    }
+
+    .method-options {
+        gap: 16px;
+    }
+
+    .method-options button {
+        padding: 16px;
+        font-size: 14px;
+    }
+
+    .table-options {
+        gap: 16px;
+    }
+
+    .table-options button {
+        padding: 16px;
+    }
+
+    .checkout-item img {
+        width: 85px;
+        height: 85px;
+    }
+
+    .checkout-item-info h4 {
+        font-size: 16px;
+    }
+
+    .checkout-item-price {
+        font-size: 15px;
+    }
+
+    .place-order-btn {
+        padding: 18px;
+        font-size: 17px;
+    }
+}
+
+/* 14. Small Phone Adjustments */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .checkout-header {
+        gap: 8px;
+    }
+
+    .checkout-header h1 {
+        font-size: 19px;
+    }
+
+    .back-link {
+        font-size: 13px;
+    }
+
+    .header-line {
+        margin-bottom: 24px;
+    }
+
+    .checkout-heading {
+        margin-bottom: 25px;
+    }
+
+    .checkout-heading h2 {
+        font-size: 26px;
+    }
+
+    .checkout-heading p {
+        font-size: 13px;
+    }
+
+    .order-method,
+    .customer-details,
+    .order-summary {
+        padding: 18px;
+        margin-bottom: 18px;
+    }
+
+    .order-method h3,
+    .customer-details h3,
+    .order-summary h3 {
+        font-size: 16px;
+    }
+
+    .method-options {
+        gap: 7px;
+    }
+
+    .method-options button {
+        font-size: 12px;
+        padding: 12px 3px;
+    }
+
+    .table-options {
+        gap: 9px;
+    }
+
+    .table-options button {
+        padding: 12px 5px;
+        font-size: 13px;
+    }
+
+    .notes-section label {
+        font-size: 14px;
+        margin-top: 22px;
+        margin-bottom: 10px;
+    }
+
+    .notes-section input,
+    .notes-section textarea {
+        font-size: 14px;
+        min-height: 50px;
+        padding: 13px;
+    }
+
+    .notes-section textarea {
+        min-height: 100px;
+    }
+
+    .checkout-item {
+        gap: 10px;
+    }
+
+    .checkout-item img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .checkout-item-info h4 {
+        font-size: 13px;
+    }
+
+    .checkout-item-info p {
+        font-size: 11px;
+    }
+
+    .checkout-item-price {
+        font-size: 12px;
+    }
+
+    .summary-row {
+        font-size: 13px;
+    }
+
+    .summary-total {
+        font-size: 16px;
+    }
+
+    #checkoutTotal {
+        font-size: 19px;
+    }
+
+    .place-order-btn {
+        padding: 15px;
+        font-size: 15px;
+    }
+}
+
+/* 15. Very Small Phones */
+
+@media (max-width: 350px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .checkout-header h1 {
+        font-size: 17px;
+    }
+
+    .back-link {
+        font-size: 12px;
+    }
+
+    .method-options {
+        gap: 5px;
+    }
+
+    .method-options button {
+        font-size: 11px;
+        padding: 11px 2px;
+    }
+
+    .checkout-item img {
+        width: 48px;
+        height: 48px;
+    }
+}

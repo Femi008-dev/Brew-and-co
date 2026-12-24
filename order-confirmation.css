@@ -1,0 +1,428 @@
+
+
+/* Order Confirmation Stylesheet */
+
+/* 1. General Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        to bottom,
+        #F5EFE5,
+        #E8D2BD
+    );
+    min-height: 100vh;
+    padding: 20px;
+    color: #493126;
+}
+
+/* 2. Header */
+
+.confirmation-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 0 25px;
+    border-bottom: 1px solid #D2AD91;
+}
+
+.confirmation-header h1 {
+    font-size: 24px;
+    color: #713D25;
+    text-align: center;
+}
+
+/* 3. Main Container */
+
+.confirmation-container {
+    width: 100%;
+    max-width: 550px;
+    margin: 45px auto;
+}
+
+/* 4. Confirmation Card */
+
+.confirmation-card {
+    background-color: #FFFFFF;
+    padding: 35px 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(73, 49, 38, 0.10);
+    width: 100%;
+}
+
+/* 5. Success Icon */
+
+.success-icon {
+    width: 75px;
+    height: 75px;
+    background-color: #E8F0E5;
+    color: #52764B;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 38px;
+    font-weight: bold;
+    margin: 0 auto 22px;
+    flex-shrink: 0;
+}
+
+/* 6. Heading */
+
+.confirmation-card h2 {
+    font-size: 24px;
+    color: #493126;
+    margin-bottom: 12px;
+}
+
+.confirmation-message {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #80543B;
+    margin-bottom: 30px;
+}
+
+/* 7. Order Details */
+
+.order-details {
+    background-color: #FAF7F2;
+    border-radius: 14px;
+    padding: 20px;
+    text-align: left;
+    margin-bottom: 25px;
+    min-width: 0;
+}
+
+.order-details h3 {
+    font-size: 17px;
+    color: #713D25;
+    margin-bottom: 18px;
+}
+
+.order-details hr {
+    border: none;
+    height: 1px;
+    background-color: #D2AD91;
+    margin: 18px 0;
+}
+
+/* 8. Confirmed Items */
+
+.confirmed-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin: 14px 0;
+    font-size: 14px;
+    min-width: 0;
+}
+
+.confirmed-item-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.confirmed-item-info h4 {
+    color: #493126;
+    font-size: 14px;
+    margin-bottom: 5px;
+    overflow-wrap: anywhere;
+}
+
+.confirmed-item-info p {
+    color: #80543B;
+    font-size: 12px;
+    margin-top: 4px;
+    line-height: 1.5;
+}
+
+.confirmed-item > span {
+    white-space: nowrap;
+}
+
+/* 9. Total */
+
+.confirmation-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #493126;
+}
+
+#confirmedTotal {
+    font-size: 21px;
+    color: #713D25;
+    white-space: nowrap;
+}
+
+/* 10. Order Number */
+
+#orderNumber {
+    color: #80543B;
+    font-size: 13px;
+    margin-bottom: 25px;
+    overflow-wrap: anywhere;
+}
+
+/* 11. Back to Menu */
+
+.back-home-btn {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    background-color: #713D25;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s ease;
+    text-align: center;
+}
+
+.back-home-btn:hover {
+    background-color: #493126;
+    transform: translateY(-2px);
+}
+
+/* 12. Tablet Responsive Design */
+
+@media (min-width: 600px) and (max-width: 900px) {
+
+    body {
+        padding: 28px;
+    }
+
+    .confirmation-header h1 {
+        font-size: 26px;
+    }
+
+    .confirmation-container {
+        max-width: 600px;
+        margin: 55px auto;
+    }
+
+    .confirmation-card {
+        padding: 42px 35px;
+    }
+
+    .success-icon {
+        width: 85px;
+        height: 85px;
+        font-size: 42px;
+    }
+
+    .confirmation-card h2 {
+        font-size: 27px;
+    }
+
+    .confirmation-message {
+        font-size: 15px;
+    }
+
+    .order-details {
+        padding: 25px;
+    }
+
+    .confirmed-item-info h4 {
+        font-size: 15px;
+    }
+
+    .back-home-btn {
+        padding: 17px;
+    }
+}
+
+/* 13. Laptop and Desktop Responsive Design */
+
+@media (min-width: 901px) {
+
+    body {
+        padding: 30px 45px;
+    }
+
+    .confirmation-header {
+        padding: 18px 0 28px;
+    }
+
+    .confirmation-header h1 {
+        font-size: 27px;
+    }
+
+    .confirmation-container {
+        max-width: 620px;
+        margin: 60px auto;
+    }
+
+    .confirmation-card {
+        padding: 45px 40px;
+        border-radius: 22px;
+    }
+
+    .success-icon {
+        width: 90px;
+        height: 90px;
+        font-size: 44px;
+        margin-bottom: 25px;
+    }
+
+    .confirmation-card h2 {
+        font-size: 28px;
+    }
+
+    .confirmation-message {
+        font-size: 15px;
+    }
+
+    .order-details {
+        padding: 25px;
+    }
+
+    .order-details h3 {
+        font-size: 19px;
+    }
+
+    .confirmed-item {
+        font-size: 15px;
+        margin: 17px 0;
+    }
+
+    .confirmed-item-info h4 {
+        font-size: 15px;
+    }
+
+    .confirmed-item-info p {
+        font-size: 13px;
+    }
+
+    .confirmation-total {
+        font-size: 17px;
+    }
+
+    #confirmedTotal {
+        font-size: 23px;
+    }
+
+    .back-home-btn {
+        padding: 18px;
+        font-size: 16px;
+    }
+}
+
+/* 14. Mobile Responsive Design */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .confirmation-header {
+        padding: 12px 0 20px;
+    }
+
+    .confirmation-header h1 {
+        font-size: 21px;
+    }
+
+    .confirmation-container {
+        margin: 30px auto;
+    }
+
+    .confirmation-card {
+        padding: 30px 18px;
+        border-radius: 17px;
+    }
+
+    .success-icon {
+        width: 68px;
+        height: 68px;
+        font-size: 34px;
+        margin-bottom: 20px;
+    }
+
+    .confirmation-card h2 {
+        font-size: 21px;
+    }
+
+    .confirmation-message {
+        font-size: 13px;
+        margin-bottom: 25px;
+    }
+
+    .order-details {
+        padding: 16px;
+        margin-bottom: 22px;
+    }
+
+    .order-details h3 {
+        font-size: 16px;
+    }
+
+    .confirmed-item {
+        gap: 8px;
+        font-size: 13px;
+    }
+
+    .confirmed-item-info h4 {
+        font-size: 13px;
+    }
+
+    .confirmed-item-info p {
+        font-size: 11px;
+    }
+
+    .confirmation-total {
+        font-size: 14px;
+    }
+
+    #confirmedTotal {
+        font-size: 19px;
+    }
+
+    #orderNumber {
+        font-size: 12px;
+    }
+
+    .back-home-btn {
+        padding: 15px;
+        font-size: 14px;
+    }
+}
+
+/* 15. Very Small Phones */
+
+@media (max-width: 350px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .confirmation-card {
+        padding: 25px 14px;
+    }
+
+    .order-details {
+        padding: 13px;
+    }
+
+    .confirmed-item {
+        gap: 6px;
+        font-size: 12px;
+    }
+
+    #confirmedTotal {
+        font-size: 17px;
+    }
+}
