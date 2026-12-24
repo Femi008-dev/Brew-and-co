@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="brew.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="brew.js" defer></script>
 </head>
 <body>
@@ -15,13 +16,21 @@
     
     <nav>
         <ul>
-          <li><a href="#">Home</a></li>
-          <li><a href="#">About</a></li>
-          <li><a href="#menu">Menu</a></li>
-          <li><a href="#Contact">Contact</a></li>
+    <li><a href="notifications.html" class="notification-link">
+    <i class="fa-solid fa-bell"></i>
+</a></li> 
         </ul>
     </nav>
 </header>
+<section class="welcome-section">
+
+    <h2>
+        Welcome back, <span id="welcomeName"></span>.
+    </h2>
+
+    <p>We're happy to have you here. What are you craving today?</p>
+
+</section>
 <section class="hero">
   
       <div class="hero-content">
@@ -65,63 +74,124 @@
       </div>
 </section>
 
+
 <section class="menu" id="menu">
-  
+
     <div class="menu-heading">
-   
-     <div class="menu-label">
-       <span></span>
-       <span>OUR MENU</span>
-       <span></span>
-     </div>
-     
-      <h2>Find your perfect cup</h2>
-      <p>Simple. Delicious. Always Satisfying.</p>
-      
-   </div>
-   
-   <div class="menu-cards">
-       
-       <div class="menu-card">
-           <img src="images/Iced-latte.JPEG" alt="iced-latte">
-           
-           <div class="menu-info">
-               <h3>Iced Latte</h3>
-               <p>Chilled espresso with snooth milk.</p>
-               <span>N 2,500</span>
-           </div>
-       </div>
-       
-       <div class="menu-card">
-           <img src="images/Cappuccino.JPEG" alt="cappucinno">
-           <div class="menu-info">
-               <h3>Cappuccino</h3>
-              <p>Rich creamy and smooth.</p>
-               <span>N 3000</span>
-           </div>
-       </div>
-       
-       <div class="menu-card">
-  <img src="images/Mocha.JPEG" alt="mocha jhoor ">
-           <div class="menu-info">
-               <h3>Mocha</h3>
-               <p>Chocolate meets coffee perfection</p>
-               <span>N 3500</span>
-           </div>
-       </div>
-       
-       <div class="menu-card">
-           <img src="images/Vanilla-latte.JPEG" alt="you no sabi vanilla keh">
-           <div class="menu-info">
-               <h3>Vanilla Latte</h3>
-               <p>Smooth coffee,sweet vanilla.</p>
-               <span>N 4000</span>
-           </div>
-       </div>
-       
-   </div>
-     
+
+        <div class="menu-label">
+            <span></span>
+            <span>OUR MENU</span>
+            <span></span>
+        </div>
+
+        <h2>Find your perfect cup</h2>
+        <p>Simple. Delicious. Always Satisfying.</p>
+
+    </div>
+
+    <div class="menu-cards">
+
+        <a href="drink-details.html?drink=iced-latte" class="menu-card">
+            <img src="images/Iced-latte.JPEG" alt="Iced Latte">
+            <div class="menu-info">
+                <h3>Iced Latte</h3>
+                <span>View details →</span>
+            </div>
+        </a>
+
+        <a href="drink-details.html?drink=cappuccino" class="menu-card">
+            <img src="images/Cappuccino.JPEG" alt="Cappuccino">
+            <div class="menu-info">
+                <h3>Cappuccino</h3>
+                <span>View details →</span>
+            </div>
+        </a>
+
+        <a href="drink-details.html?drink=mocha" class="menu-card">
+            <img src="images/Mocha.JPEG" alt="Mocha">
+            <div class="menu-info">
+                <h3>Mocha</h3>
+                <span>View details →</span>
+            </div>
+        </a>
+
+        <a href="drink-details.html?drink=vanilla-latte" class="menu-card">
+            <img src="images/Vanilla-latte.JPEG" alt="Vanilla Latte">
+            <div class="menu-info">
+                <h3>Vanilla Latte</h3>
+                <span>View details →</span>
+            </div>
+        </a>
+
+        <a href="drink-details.html?drink=espresso" class="menu-card">
+            <img src="images/Espresso.JPEG" alt="Espresso">
+            <div class="menu-info">
+                <h3>Espresso</h3>
+                <span>View details →</span>
+            </div>
+        </a>
+
+        <a href="drink-details.html?drink=americano" class="menu-card">
+            <img src="images/Americano.JPEG" alt="Americano">
+            <div class="menu-info">
+                <h3>Americano</h3>
+                <span>View details →</span>
+            </div>
+        </a>
+
+        <a href="drink-details.html?drink=caramel-macchiato" class="menu-card">
+            <img src="images/Caramel-macchiato.JPEG" alt="Caramel Macchiato">
+            <div class="menu-info">
+                <h3>Caramel Macchiato</h3>
+                <span>View details →</span>
+            </div>
+        </a>
+
+        <a href="drink-details.html?drink=flat-white" class="menu-card">
+            <img src="images/Flat-white.JPEG" alt="Flat White">
+            <div class="menu-info">
+                <h3>Flat White</h3>
+                <span>View details →</span>
+            </div>
+        </a>
+
+        <a href="drink-details.html?drink=cold-brew" class="menu-card">
+            <img src="images/Cold-brew.JPEG" alt="Cold Brew">
+            <div class="menu-info">
+                <h3>Cold Brew</h3>
+                <span>View details →</span>
+            </div>
+        </a>
+
+        <a href="drink-details.html?drink=iced-mocha" class="menu-card">
+            <img src="images/Iced-mocha.JPEG" alt="Iced Mocha">
+            <div class="menu-info">
+                <h3>Iced Mocha</h3>
+                <span>View details →</span>
+            </div>
+        </a>
+
+        <a href="drink-details.html?drink=spanish-latte" class="menu-card">
+            <img src="images/Spanish-latte.JPEG" alt="Spanish Latte">
+            <div class="menu-info">
+                <h3>Spanish Latte</h3>
+                <span>View details →</span>
+            </div>
+        </a>
+
+        <a href="drink-details.html?drink=hazelnut-latte" class="menu-card">
+            <img src="images/Hazelnut-latte.JPEG" alt="Hazelnut Latte">
+            <div class="menu-info">
+                <h3>Hazelnut Latte</h3>
+                <span>View details →</span>
+            </div>
+        </a>
+
+    </div>
+
 </section>
+
 
 <section class="contact-banner">
     <div class="contact-text">
@@ -240,5 +310,30 @@
     </div>
 
 </footer>
+
+<nav class="bottom-nav">
+
+    <a href="home.html" class="nav-item active">
+        <i class="fa-solid fa-house"></i>
+        <span>Home</span>
+    </a>
+
+    <a href="#menu" class="nav-item">
+        <i class="fa-solid fa-mug-hot"></i>
+        <span>Menu</span>
+    </a>
+
+ <a href="cart.html" class="nav-item">
+   <i class="fa-solid fa-cart-shopping"></i>
+    <span>Cart</span>
+</a>
+
+  <a href="./profile.html" class="nav-item">
+    <i class="fa-regular fa-user"></i>
+    <span>Profile</span>
+</a>
+
+</nav>
+
 </body>
 </html>
