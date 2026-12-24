@@ -16,7 +16,7 @@ body {
 /* Welcome Page */
 .welcome-page {
     min-height: 100vh;
-    background-image: url("images/main-background.PNG");
+     background-image: url("images/main-backgrounds.webp");
     display: flex;
     justify-content: center;
     align-items: center;
