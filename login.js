@@ -1,4 +1,3 @@
-alert("JavaScript is connected!");
 const supabaseClient = window.supabase.createClient(
     "https://xezckwugiwprkmvllpgs.supabase.co",
 "sb_publishable_U6QYIBt8WgMMib1EsUlYiA_dr8fkhFu"
@@ -90,8 +89,9 @@ window.location.href = "home.html";
     });
 
     // 6. Continue as guest
-    guestBtn.addEventListener("click", function() {
-        window.location.href = "home.html";
-    });
+    guestBtn.addEventListener("click", async function() {
+    await supabaseClient.auth.signOut();
+    window.location.href = "home.html";
+});
 
 });
